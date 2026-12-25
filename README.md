@@ -42,6 +42,7 @@ Catatan konfigurasi yang mungkin perlu diubah:
 
 ## Catatan perubahan
 
+- v6 (2026-12-25): spacing dirapikan sesuai arahan — wrapper luar (header/section/footer) tanpa padding/margin global, semua padding diatur di inner per section (`.topbar-inner`, `.hero-inner`, `.inner-kenapa`, `.inner-tanaman`, `.inner-cara-pesan`, `.inner-tanya-jawab`, `.final-inner`, `.footer-inner`). Sekalian poles visual: bayangan lebih lembut, garis lebih tipis, foto tidak lagi miring, marquee lebih landai.
 - v5 (2026-12-25): perbaikan horizontal scroll di mobile — marquee dibungkus wrapper overflow-hidden, elemen absolute hero (badge/kartu) tidak lagi keluar viewport, `overflow-x: clip` di html+body, judul boleh wrap, dan semua emoji diganti ikon SVG berwarna di `img/icons/`.
 - v4 (2026-12-25): desain ulang total agar tidak terkesan generik/AI slop — gaya editorial pertanian (krem, hijau tua, aksen oranye/lime, tipografi besar, garis tebal, bayangan keras), animasi masuk saat scroll, parallax gambar, marquee tanaman, badge berputar, kartu melayang, hover interaktif, dan daftar tanaman per segmen yang langsung membuka WhatsApp. Konten tetap jujur tanpa klaim berlebihan.
 - v3 (2026-12-25): source dirapikan terstruktur — CSS ke `assets/css/style.css`, JavaScript ke `assets/js/main.js`, gambar ke `img/`.
