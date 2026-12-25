@@ -272,3 +272,45 @@ h1{font-size:clamp(2.7rem,7.5vw,5rem); font-weight:900; margin:1.1rem 0 1.2rem}
   .reveal{opacity:1; transform:none}
   .marquee-track{animation:none}
 }
+
+/* ---------- v5: anti horizontal scroll + ikon berwarna ---------- */
+html,body{overflow-x:clip; max-width:100%}
+body{position:relative}
+main,section,header,footer,.hero,.section,.final{max-width:100%}
+.hero>* ,.sec-head>* ,.row>* ,.steps>* ,.builder-grid>*{min-width:0}
+img,svg,video{max-width:100%}
+em{white-space:normal; box-decoration-break:clone; -webkit-box-decoration-break:clone}
+.marquee-wrap{overflow:hidden; padding:.55rem 0; margin:-.55rem 0}
+.marquee{width:100%; transform:rotate(-1.2deg) scale(1.03)}
+.hero-media{margin-inline:.35rem}
+.hero-badge{left:0; top:-22px}
+.hero-card{left:8px; max-width:min(290px,calc(100% - 16px))}
+.hero-img-wrap{box-shadow:10px 10px 0 var(--lime)}
+.section-dark{overflow:hidden}
+.photo-strip{padding-inline:.45rem}
+.crop{min-width:0}
+.crop-name{display:inline-flex; align-items:center; gap:.65rem; min-width:0}
+.crop-desc{min-width:0}
+.icon{width:26px; height:26px; flex:none; display:inline-block; vertical-align:middle}
+.icon-brand{width:26px; height:26px}
+.icon-badge{width:34px; height:34px}
+.icon-crop{width:40px; height:40px}
+.icon-footer{width:24px; height:24px}
+.icon-sticky{width:28px; height:28px; margin-right:.55rem}
+.chip{gap:.5rem}
+.footer-brand{display:inline-flex; align-items:center; gap:.5rem}
+.sticky-cta{max-width:calc(100vw - 28px)}
+@media(max-width:560px){
+  .topbar{gap:.7rem; padding-inline:.9rem}
+  .brand{font-size:1.02rem}
+  .btn-small{padding:.55rem .85rem; font-size:.88rem; white-space:nowrap}
+  h1{font-size:clamp(2.35rem,11.5vw,3.2rem)}
+  .hero{padding-inline:1rem}
+  .hero-badge{width:96px; height:96px}
+  .hero-badge-center{width:46px; height:46px}
+  .crop{gap:.8rem}
+  .crop-desc{display:none}
+  .icon-crop{width:34px; height:34px}
+  .builder{box-shadow:7px 7px 0 var(--lime)}
+  .step{box-shadow:5px 5px 0 var(--ink)}
+}

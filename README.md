@@ -16,7 +16,10 @@ landing-page-pupuk/
 └── img/
     ├── lahan-sayur.jpg     # Gambar hero
     ├── petani-sawah.jpg    # Foto strip sawah
-    └── bibit-tanaman.jpg   # Foto strip bibit
+    ├── bibit-tanaman.jpg   # Foto strip bibit
+    └── icons/              # Ikon SVG berwarna (bukan emoji)
+        ├── sprout.svg, wheat.svg, leafy-green.svg, chili.svg
+        └── pot.svg, leaf.svg, chat.svg, chat-white.svg
 ```
 
 HTML, CSS, JavaScript, dan gambar terpisah — tidak disatukan dalam satu file.
@@ -39,6 +42,7 @@ Catatan konfigurasi yang mungkin perlu diubah:
 
 ## Catatan perubahan
 
+- v5 (2026-12-25): perbaikan horizontal scroll di mobile — marquee dibungkus wrapper overflow-hidden, elemen absolute hero (badge/kartu) tidak lagi keluar viewport, `overflow-x: clip` di html+body, judul boleh wrap, dan semua emoji diganti ikon SVG berwarna di `img/icons/`.
 - v4 (2026-12-25): desain ulang total agar tidak terkesan generik/AI slop — gaya editorial pertanian (krem, hijau tua, aksen oranye/lime, tipografi besar, garis tebal, bayangan keras), animasi masuk saat scroll, parallax gambar, marquee tanaman, badge berputar, kartu melayang, hover interaktif, dan daftar tanaman per segmen yang langsung membuka WhatsApp. Konten tetap jujur tanpa klaim berlebihan.
 - v3 (2026-12-25): source dirapikan terstruktur — CSS ke `assets/css/style.css`, JavaScript ke `assets/js/main.js`, gambar ke `img/`.
 - v2 (2026-12-25): gambar dikompres, font sistem, meta Open Graph, pilihan pesan cepat padi/sayur/cabai.
